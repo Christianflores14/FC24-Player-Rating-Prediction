@@ -453,11 +453,8 @@ Open the project notebook, restart the kernel, and run all cells to reproduce th
 
 ## 17. Acknowledgements
 
-This project was developed using machine learning concepts covered throughout my coursework at the University of North Carolina at Charlotte.
+This project was done using the coursework/lecture/class notes/assignments from ITCS 3156 Intro to Machine Learning. ChatGPT was used as a tool to help with any technical issues, debugging/corrections and making the report clearer.
 
-ChatGPT was used to assist with project planning, code development, debugging, explanations, and documentation.
-
-The experimental results were obtained through the execution of the project's Jupyter Notebook.
 
 ---
 
