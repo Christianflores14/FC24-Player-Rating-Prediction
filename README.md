@@ -1,4 +1,4 @@
-EA Sports FC 24 Player Rating Prediction
+## EA Sports FC 24 Player Rating Prediction
 
 Project Overview
 
