@@ -1,4 +1,4 @@
-# ⚽ EA Sports FC 24 Player Rating Prediction
+# EA Sports FC 24 Player Rating Prediction
 
 ### Predicting Soccer Player Overall Ratings Using Linear Regression and Artificial Neural Networks
 
